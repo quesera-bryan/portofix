@@ -219,6 +219,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DhhfbrkCHAq.jpg',
     externalUrl: 'https://www.instagram.com/reel/DhhfbrkCHAq/?hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -227,6 +228,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DhKURrPjlm1.jpg',
     externalUrl: 'https://www.instagram.com/reel/DhKURrPjlm1/?bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -235,6 +237,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Dg9cTPpiqG6.jpg',
     externalUrl: 'https://www.instagram.com/reel/Dg9cTPpiqG6/?lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -243,6 +246,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Dgt_iMNj93K.jpg',
     externalUrl: 'https://www.instagram.com/reel/Dgt_iMNj93K/?evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -251,6 +255,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DgqnUn-DBpP.jpg',
     externalUrl: 'https://www.instagram.com/reel/DgqnUn-DBpP/?dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -259,6 +264,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DgEy1KjjaYQ.jpg',
     externalUrl: 'https://www.instagram.com/reel/DgEy1KjjaYQ/?evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -267,6 +273,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Df1WC-eCHPv.jpg',
     externalUrl: 'https://www.instagram.com/reel/Df1WC-eCHPv/?avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -275,6 +282,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for LR Finance Solutions, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DfWcgGanAO9.jpg',
     externalUrl: 'https://www.instagram.com/reel/DfWcgGanAO9/?knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -283,6 +291,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DhkAzZzhNFW.jpg',
     externalUrl: 'https://www.instagram.com/reel/DhkAzZzhNFW/?jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -291,6 +300,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Dhe3RATP_Wn.jpg',
     externalUrl: 'https://www.instagram.com/reel/Dhe3RATP_Wn/?gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -299,6 +309,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DhR_OZmukj3.jpg',
     externalUrl: 'https://www.instagram.com/reel/DhR_OZmukj3/?bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -307,6 +318,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Dg9Y3LvhBJz.jpg',
     externalUrl: 'https://www.instagram.com/reel/Dg9Y3LvhBJz/?dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -315,6 +327,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Dg60Eh4ScR7.jpg',
     externalUrl: 'https://www.instagram.com/reel/Dg60Eh4ScR7/?fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -323,6 +336,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DgzFsBXPW8g.jpg',
     externalUrl: 'https://www.instagram.com/reel/DgzFsBXPW8g/?evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -331,6 +345,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DgoJzvevsIq.jpg',
     externalUrl: 'https://www.instagram.com/reel/DgoJzvevsIq/?bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -339,6 +354,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/DgLSR6eChd9.jpg',
     externalUrl: 'https://www.instagram.com/reel/DgLSR6eChd9/?gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -347,6 +363,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Df9BEzlOgGL.jpg',
     externalUrl: 'https://www.instagram.com/reel/Df9BEzlOgGL/?fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -355,6 +372,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Df33Zsog3IP.jpg',
     externalUrl: 'https://www.instagram.com/reel/Df33Zsog3IP/?cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -363,6 +381,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Dfq_cJnkWDC.jpg',
     externalUrl: 'https://www.instagram.com/reel/Dfq_cJnkWDC/?evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
   {
@@ -371,6 +390,7 @@ export const projects: Project[] = [
     category: 'Promotional video',
     description: 'Short-form promotional edit created for Low Rate Property, an international client.',
     aspectRatio: '9 / 16',
+    thumbnail: '/images/instagram-reels/international/Dfl12PzDxu3.jpg',
     externalUrl: 'https://www.instagram.com/reel/Dfl12PzDxu3/?gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
   },
 ]
